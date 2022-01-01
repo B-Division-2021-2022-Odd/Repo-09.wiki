@@ -1,0 +1,4 @@
+|project/idea|working|components| mechanism|link|name of student and roll number|
+|------------|-------|---------|--------|-----|----------------|
+|generation of electricity by wastes|as we put waste in net mesh which has solar panels and burn it the solar panel absorbs the photon and starts generating electricity|metal net mesh box/solar panels/batteries/ led lights/jack/wires| absorption of photons by solar panel and solar panel generating electricity| https://youtu.be/TbsmBS02tqQ|tisha kawad/ 257|
+|0 gravity water droplet|the set up has some 50 hz of sound which controls water the movement of water|led,pcb,resistors,capacitors, DC socket, electrolytic capacitors,IC,LAPTOP|It works on the principle of sound and waves|https://youtu.be/AKQfMmbW6So|tisha kawad/257|
