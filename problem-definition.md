@@ -1,11 +1,11 @@
 # 1.1 Questions and answers
 |sl.  no. | Question | answer | constraints/functions/objectives|
 |---------|----------|--------|---------------------------------|
-|1| What should be the diameter of the model| It should be 3cm in diameter| constraints|
-|2|What should be the size of the model | It should be 16X18X16 inch | constraints|
-|3|How many rotations should it complete | 40 rotations per minutes| constraints|
-|4|What should be the working hours for the model| minimum 4 hours|constraints|
-|5|What should be the working hours for the model |Rs 4000| constraint|
+|1| What should be the diameter of the model| It should be 3cm in diameter| constraint|
+|2|What should be the size of the model | It should be 16X18X16 inch | constraint|
+|3|How many rotations should it complete | 40 rotations per minutes| constraint|
+|4|What should be the working hours for the model| minimum 4 hours| constraint|
+|5|What should be the working hours for the model | ₹4000| constraint|
 |6|What additional function should the model perform| speed and direction control| objective|
 |7|What should be the size of the model's base |17X17X3|Constraint|
 |8|How should the model be controlled | User control | objective |
