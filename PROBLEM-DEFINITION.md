@@ -2,7 +2,7 @@
  |Table 1 Questions and Answers|
  |-----------------------------|
 
-|sl.  no. | Question | answer | constraints/functions/objectives|
+|Sl.  no. | Question | Answer | Constraints/Functions/Objectives|
 |---------|----------|--------|---------------------------------|
 |1| What should be the diameter of the model| It should be 9 inch| constraint|
 |2|What should be the size of the model | It should be 16X18X16 inch | constraint|
@@ -45,7 +45,7 @@ Design a model which should have speed control, direction control, user control,
 
 # 1.3 Identifying Client's Constraints 
 
-|Table 3: constraints identified |
+|Table 3: Constraints identified |
 |--------------------------------|
 
 |Sl. No.| Constraints|
