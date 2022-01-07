@@ -4,8 +4,8 @@
 
 |Sl.  no. | Question | Answer | Constraints/Functions/Objectives|
 |---------|----------|--------|---------------------------------|
-|1| What should be the diameter of the model| It should be 9 inch| constraint|
-|2|What should be the size of the model | It should be 16X18X16 inch | constraint|
+|1| What should be the diameter of the model?| It should be 9 inch| constraint|
+|2|What should be the size of the model? | It should be 16X18X16 inch | constraint|
 |3|How many rotations should it have ? | 40 rotations per minutes| constraint|
 |4|What should be the working hours for the model?| minimum 4 hours |constraint|
 |5|What should be the budget for the model? |₹4000| constraint|
@@ -16,7 +16,7 @@
 |10|What should be the direction of rotation? | clockwise| function|
 |11|Where are u placing this model? |corner of the main hall| objective|
 |12|Should it be portable? |yes  it should be portable one | objective|
-|13|What about the model notifying you after each rotation| I would like to have that function| function| 
+|13|What about the model notifying you after each rotation? | I would like to have that function| function| 
 |14|Should it display the number of rotations? |yes it should be displayed| function|
 |15|Would you like to change the rpm of the model? | I would like to have a knob which can change the model's rpm | function|
 |16|What is the range of age of the operators? |above 15 years| constraint|
