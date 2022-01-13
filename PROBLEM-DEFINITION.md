@@ -25,7 +25,7 @@
 |19|what should the number of arm | 5 in number| constraint|
 |20|how should the model be operated? | semi automatic |objective |
 |21|What should be the age limit to use this model| above 12 years| constraint|
-|22|What should be the shape of the arms| cylindrical blades| objective |
+|22|What should be the shape of the arms| cylindrical shaped| objective |
 
 # 1.2 Identifying Client's Objective
 
@@ -39,7 +39,7 @@
 |3|It should be placed near the river |
 |4|It should not be portable|
 |5|It should have a brand name |
-|6|the shape of the arms should have cylindrical blades|
+|6|the arms should have cylindrical shape|
 
 Problem Definition Version 1.1:-
 
@@ -53,20 +53,20 @@ Design a model which should have direction control, user control, should be plac
 
 |Sl. No.| Constraints|
 |-------|------------|
-|1| length of each arm is of 9 inch | 
-|2|width of each arm should be of 3 inch |
+|1| each arm should be of 9 inch | 
+|2|width of each arm should be 3 inch |
 |3|It should have 10 rotations per minute |
 |4|It has to work for minimum 12 hours|
 |5|The budget of the model is ₹4000|
 |6|The size of the model's base is 17x17x3 inch |
 |7|The model should be made within 1 month|
 |8|Age limit of the operator of the model should be above  12 years|
-|9|capacity of the tank is 50 liters|
+|9|capacity of the tank should not exceed 50 liters|
 |10|The number of arms are 5 |
 
 Problem Definition Version 1.2:-
 
-Design a model which should have direction control, user control, should be placed near the river, should not be portable, it should have cylindrical blades and it should have a brand name given by the client. Length of each arm is of 9 inch, width of each arm should be 3 inch, it should have 10 rotations per minute, it has to work for minimum 12 hours, budget of the model is ₹4000, the size of the model is 17X17X3 inch,the deadline to submit this model is within 1 month, age limit of the model is above 12 years, capacity of the tank is 50 liters and the number of arms is 5.
+Design a model which should have direction control, user control, should be placed near the river, should not be portable, it should have cylindrical blades and it should have a brand name given by the client. Length and widht of each arm is must be 9 inch and 3 inch respectively, it should have 10 rotations per minute, it has to work for minimum 12 hours, budget of the model is ₹4000, the size of the model is 17X17X3 inch,the deadline to submit this model is within 1 month, age limit of the operator of the model is above 12 years, capacity of the tank is 50 liters and the number of arms is 5.
 
 
 
@@ -78,8 +78,8 @@ Design a model which should have direction control, user control, should be plac
 |Sl. No.| Functions |
 |-------|-----------|
 |1| Direction of rotation is clockwise |
-|2|The number of rotations should be displayed| 
-|3|A knob which can change the rpm of the model|
+|2|quantity of water dispensed should be displayed| 
+|3| it should have A knob which can change the rpm of the wheel|
 |4|It should notify once the tank is filled |
 
 Problem Definition Version 1.3
