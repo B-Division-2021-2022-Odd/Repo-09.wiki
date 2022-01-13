@@ -4,27 +4,26 @@
 
 |Sl.  no. | Question | Answer | Constraints/Functions/Objectives|
 |---------|----------|--------|---------------------------------|
-|1| What should be the diameter of the model?| It should be 9 inch| constraint|
-|2|What should be the size of the model? | It should be 16X18X16 inch | constraint|
-|3|How many rotations should it have ? | 40 rotations per minutes| constraint|
+|1| What should be the length of each side of the arm?| It should be 9 inch| constraint|
+|2|What should be the width of each arm? | It should be 3 inch | constraint|
+|3|what should the average rpm be ? | 10 rotations per minutes| constraint|
 |4|What should be the working hours for the model?| minimum 4 hours |constraint|
 |5|What should be the budget for the model? |₹4000| constraint|
-|6|What additional function should the model perform?| speed and direction control| objective|
+|6|What additional function should the model perform?|  direction control| objective|
 |7|What should be the size of the model's base? |17X17X3 inch |Constraint|
 |8|How should the model be controlled? | User control | objective |
 |9|What is the deadline to submit the model? |1 month | constraint|
 |10|What should be the direction of rotation? | clockwise| function|
-|11|Where are u placing this model? |corner of the main hall| objective|
-|12|Should it be portable? |yes  it should be portable one | objective|
-|13|What about the model notifying you after each rotation? | I would like to have that function| function| 
-|14|Should it display the number of rotations? |yes it should be displayed| function|
-|15|Would you like to change the rpm of the model? | I would like to have a knob which can change the model's rpm | function|
-|16|What is the range of age of the operators? |above 15 years| constraint|
-|17|What should be the logo displayed on the model? |the logo will be sent through mail | objective|
-|18|What should be the weight of the model?|4 kg |constraint|
-|19|Should it be rotating or revolving? |rotating| function |
-|20|What should be the number of the arms? | 5 in number| constraint|
-
+|11|Where are u placing this model? |near the river| objective|
+|12|Should it be portable? |no it should not be | objective|
+|13|What about the model notifying you after the tank is filled each time ? | I would like to have that function| function| 
+|14|Should it display the quantity of water filled ? |yes it should be displayed| function|
+|15| should the speed be constant throughout? | I would like to have a knob which can change the model's rpm | function|
+|16|water limit per user? |50 ltrs | constraint|
+|17|What about branding? |the logo will be sent through mail | objective|
+|18|Where should we store the water?|in the tank |constraint|
+|19|what should the number of arm | 5 in number| constraint|
+|20|how should the model be operated? | semi auto matic|objective |
 # 1.2 Identifying Client's Objective
 
 |Table 2: Objectives Identified |
