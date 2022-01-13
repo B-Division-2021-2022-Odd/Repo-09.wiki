@@ -24,6 +24,7 @@
 |18|Where should we store the water?|in the tank |objective|
 |19|how many number of arms should the model have? | 5 in number| constraint|
 |20|What should be the age limit of the user to use this model| above 12 years| constraint|
+|21|what about cleaning the water?| yes clean the water |function|
 
 # 1.2 Identifying Client's Objective
 
@@ -78,12 +79,13 @@ Design a model which should have direction control, user control, should be plac
 |2|quantity of water dispensed should be displayed| 
 |3| it should have A knob which can change the rpm of the wheel|
 |4|It should notify everytime the tank is filled |
+|5|it should clean the water|
 
 Problem Definition Version 1.3
 
 Design a model which should have direction control, user control, should be placed near the river, should not be portable,
 it should have a brand logo given by the client. Length and widht of each arm is must be 9 inch and 3 inch respectively, it should have 10 rotations per minute, it has to work for minimum 12 hours, budget of the model is ₹4000, the size of the model is 17X17X3 inch,the deadline to submit this model is within 1 month, age limit of the operator of the model is above 12 years, capacity of the tank is 50 liters and the number of arms is 5.
-direction of rotation is clockwise, quantity of water dispensed should be displayed. It has a knob which can change the rpm of the model and it notifies everytime the tank is filled.   
+direction of rotation is clockwise, quantity of water dispensed should be displayed. It has a knob which can change the rpm of the model and it notifies everytime the tank is filled. it should also clean the water.
 
 
 
