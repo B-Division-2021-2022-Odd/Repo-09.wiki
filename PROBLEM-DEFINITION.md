@@ -84,7 +84,7 @@ Design a model which should have direction control, user control, should be plac
 
 Problem Definition Version 1.3
 
-Design a model which should have direction control, user control, should be placed near the river, should not be portable, it should have cylindrical blades and it should have a brand name given by the client. Length of each arm is of 9 inch, width of each arm should be 3 inch, it should have 10 rotations per minute, it has to work for minimum 12 hours, budget of the model is ₹4000, the size of the model is 17X17X3 inch ,the deadline to submit this model is within 1 month, age limit of the model is above 12 years, capacity of the tank is 50 liters and the number of arms is 5. Direction of rotation is clockwise, the number of rotations should be displayed. It has a knob which can change the rpm of the model and it notifies once the tank is filled.   
+Design a model which should have direction control, user control, should be placed near the river, should not be portable, it should have cylindrical blades and it should have a brand name given by the client. Length and width of each arm is must be 9 inch and 3 inch respectively, it should have 10 rotations per minute, it has to work for minimum 12 hours, budget of the model is ₹4000, the size of the model is 17X17X3 inch,the deadline to submit this model is within 1 month, age limit of the operator of the model is above 12 years, capacity of the tank is 50 liters and the number of arms is 5.direction of rotation is clockwise, the number of rotations should be displayed. It has a knob which can change the rpm of the model and it notifies once the tank is filled.   
 
 
 
