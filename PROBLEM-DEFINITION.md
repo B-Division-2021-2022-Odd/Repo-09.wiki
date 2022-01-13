@@ -77,7 +77,6 @@ Design a model which should have direction control, user control, should be plac
 
 |Sl. No.| Functions |
 |-------|-----------|
-
 |1| Direction of rotation is clockwise |
 |2|The number of rotations should be displayed| 
 |3|A knob which can change the rpm of the model|
