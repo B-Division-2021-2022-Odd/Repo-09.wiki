@@ -20,7 +20,7 @@
 |6|Speed control |change the speed as per the input|
 | | | move the model with with the desired speed |
 
-# FUNCTION TREE
+# 2.2 FUNCTION TREE
 ![function tree](https://user-images.githubusercontent.com/96838571/149623084-c37b5273-c83d-4016-8adc-5e330f3879e3.png)
 
 # 2.3 MORPHOLOGICAL CHART
@@ -28,8 +28,8 @@
 |Sl.No.| Sub functions |Means 1|Means 2	|Means 3|Means 4|
 |------|---------------|-------|--------|-------|-------|
 |1|Accept user input |![](https://simplotronsblog.files.wordpress.com/2016/05/7dfb5-illuminated-tactile-switch.jpg)Push key|![](https://i.stack.imgur.com/arRAG.jpg) Switch key|![](https://www.futurlec.com/Pictures/SLIDESWITCH03.jpg) Slide key|![](https://www.electronicsforu.com/wp-contents/uploads/2019/04/switch-final1.jpg) Touch switch |
-|2|Container for water collection |2 liter | 3 liter| 4 liter |5 liter|
-|3|Storage tank| 100 liter| 200 liter|300 liter|500 liter|
+|2|Container for water collection |2 litres | 3 litres| 4 litres |5 litres|
+|3|Storage tank| 100 litres| 200 litres|300 litres|500 litre|
 |4|Sensor| touch sensor | metal sensor | weight sensor| ir sensor|
 |5|Tap|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQodHZl5VlK_5VLQdvy3Aalima6DCo-Gkd37A&usqp=CAU)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLJSm5UK9_waz3XSVReB7m0A7ZzfmboWAFGw&usqp=CAU)|![](https://thumbs.dreamstime.com/z/metal-water-pipe-28612403.jpg)|![](https://cdn.shopify.com/s/files/1/0056/8521/5347/products/Stainless_Steel_Tap1_1500x.jpg?v=1533544679)|
 |6|Display water limit |![](https://cdn.sparkfun.com//assets/parts/4/9/2/00710-01.jpg) LCD Screen |![](https://activedark.files.wordpress.com/2012/10/led-lights-4.jpg?w=478) LED lights|![](https://m.media-amazon.com/images/I/81+wgJuEJSL._AC_SS450_.jpg) Speker|![Buzzer](https://5.imimg.com/data5/SX/WA/MY-944410/buzzers-mini-250x250.jpg) Buzzer|
