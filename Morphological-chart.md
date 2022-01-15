@@ -20,9 +20,8 @@
 |6|Speed control |change the speed as per the input|
 | | | move the model with with the desired speed |
 
-# 2.2 FUNCTION TREE
-
-
+# FUNCTION TREE
+![ FUNCTION TREE ](blob:https://web.whatsapp.com/fc6f21cc-ac07-43b3-b851-408b37c9c517)
 
 # 2.3 MORPHOLOGICAL CHART
 
