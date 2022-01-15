@@ -20,6 +20,10 @@
 |6|Speed control |change the speed as per the input|
 | | | move the model with with the desired speed |
 
+# 2.2 FUNCTION TREE
+
+
+
 # 2.3 MORPHOLOGICAL CHART
 
 |Sl.No.| Sub functions |Means 1|Means 2	|Means 3|Means 4|
