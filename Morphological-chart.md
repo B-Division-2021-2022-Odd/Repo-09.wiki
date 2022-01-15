@@ -24,7 +24,7 @@
 
 |Sl.No.| Sub functions |Means 1|Means 2	|Means 3|Means 4|
 |------|---------------|-------|--------|-------|-------|
-|1|Accept user input |![](https://simplotronsblog.files.wordpress.com/2016/05/7dfb5-illuminated-tactile-switch.jpg)|![](https://i.stack.imgur.com/arRAG.jpg)|![](https://www.futurlec.com/Pictures/SLIDESWITCH03.jpg)|https://www.electronicsforu.com/wp-contents/uploads/2019/04/switch-final1.jpg|
+|1|Accept user input |![](https://simplotronsblog.files.wordpress.com/2016/05/7dfb5-illuminated-tactile-switch.jpg)|![](https://i.stack.imgur.com/arRAG.jpg)|![](https://www.futurlec.com/Pictures/SLIDESWITCH03.jpg)|![](https://www.electronicsforu.com/wp-contents/uploads/2019/04/switch-final1.jpg)|
 |2|Container for water collection |
 |3|Storage tank|
 |4|Sensor|
