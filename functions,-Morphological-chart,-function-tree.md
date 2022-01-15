@@ -5,7 +5,7 @@
 | | |turn on the model 
 |2|collect water from source | take the container to the water source |
 | | |fill the container with water|
-| | |take the water up up to the storage tank|
+| | |take the water up to the storage tank|
 | | |carry the bucket to the storage tank|
 | | |dispense the water in the tank|
 | | |stop after the tank is filled|
