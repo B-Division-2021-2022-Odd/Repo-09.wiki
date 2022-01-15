@@ -21,7 +21,7 @@
 | | | move the model with with the desired speed |
 
 # FUNCTION TREE
-![](https://photos.google.com/search/_tra_/photo/AF1QipMF_vbyJunXr5XNeCuocMi8notRXXvVLEq9HYyS)
+
 
 # 2.3 MORPHOLOGICAL CHART
 
