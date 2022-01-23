@@ -1,4 +1,7 @@
-# 1.1 Questions and answers
+#Need statement
+fetching the water which is below the ground level for the villagers
+we are using perpetual motion for achieving this need
+# 3.1 Questions and answers
  |Table 1 Questions and Answers|
  |-----------------------------|
 
@@ -26,7 +29,7 @@
 |20|What should be the age limit of the user to use this model| above 12 years| constraint|
 |21|what about cleaning the water?| yes clean the water |function|
 
-# 1.2 Identifying Client's Objective
+# 3.3 Identifying Client's Objective
 
 |Table 2: Objectives Identified |
 |-------------------------------|
@@ -44,7 +47,7 @@ Problem Definition Version 1.1:-
 Design a model which should have direction control, user control, should be placed near the river, should not be portable, it should have a brand logo given by the client.
 
 
-# 1.3 Identifying Client's Constraints 
+# 3.4 Identifying Client's Constraints 
 
 |Table 3: Constraints identified |
 |--------------------------------|
@@ -68,7 +71,7 @@ Design a model which should have direction control, user control, should be plac
 
 
 
-# 1.4 Identifying clients function 
+# 3.5 establishing function 
 
 |Table 4: Functions Identified|
 |-----------------------------|
