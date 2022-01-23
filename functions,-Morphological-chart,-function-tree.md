@@ -1,4 +1,5 @@
-# 2.1 ESTABLISHING FUNCTIONS
+# 4 Concept Generation
+## 4.1 Establishing functions
 |Sl. No.| Functions from User Perspective| Functions from Designer perspective|
 |-------|--------------------------------|------------------------------------|
 |1|accept user input| accept user response |
@@ -20,10 +21,10 @@
 |6|Speed control |change the speed as per the input|
 | | | move the model with with the desired speed |
 
-# 2.2 FUNCTION TREE
+## 4.2 Function Tree
 ![function tree](https://user-images.githubusercontent.com/96838571/149623084-c37b5273-c83d-4016-8adc-5e330f3879e3.png)
 
-# 2.3 MORPHOLOGICAL CHART
+## 4.3 Morphological Chart
 
 |Sl. No.| Sub functions |Means 1|Means 2	|Means 3|Means 4|
 |------|---------------|-------|--------|-------|-------|
@@ -36,8 +37,8 @@
 |7|Speed and rotation|![](https://rukminim1.flixcart.com/image/416/416/k7gikcw0/electronic-hobby-kit/g/u/3/powerful-dc-motor-4500rpm-biaxial-large-torgue-diy-and-dc-original-imafpzz3rzejsxfe.jpeg?q=70) DC motor|![](https://us.nanotec.com/fileadmin/_processed_/e/0/csm_Schrittmotor_ST6018M2008_f1bafa9deb.jpg) Stepper motor |![](https://robu.in/wp-content/uploads/2017/09/Micro-Servo-SG90-9G-Eletronic-Module-RC.jpg) Servo motor |![](https://5.imimg.com/data5/XD/YK/MY-1440506/2kw-3000rpm-48v-bldc-motors-with-controller-500x500.jpg) BLDC motor|
 |8|Notifying user| LED lights | buzzer | Speaker| LED Screen|
 
-
-
+## 4.4 Generated Concepts
+design 1
 
 
 
