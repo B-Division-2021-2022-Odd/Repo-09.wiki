@@ -1,4 +1,4 @@
-Certainly, here's the modified rubric with 5 marks allocated for each criterion:
+Flipped Class Activity-2 Rubric  
 
 | Criteria                               | Excellent (4-5)                   | Good (3)                         | Satisfactory (2)                 | Poor (0-1)                       |
 |----------------------------------------|----------------------------------|----------------------------------|----------------------------------|----------------------------------|
